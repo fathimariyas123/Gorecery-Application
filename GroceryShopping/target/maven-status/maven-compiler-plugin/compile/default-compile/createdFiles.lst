@@ -1,0 +1,11 @@
+utilities\RandomDataUtility.class
+pages\AdminUserpage.class
+utilities\ScreenshotUtility.class
+pages\HomePage.class
+pages\Loginpage.class
+utilities\ExtendReportUtility.class
+utilities\WaitUtlilty.class
+pages\ManageNewsPage.class
+constants\Constants.class
+utilities\Excelutility.class
+utilities\PageUtility.class
