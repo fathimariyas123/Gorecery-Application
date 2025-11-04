@@ -12,20 +12,24 @@ public class Excelutility {
 	static FileInputStream f;
 	static XSSFWorkbook wb;
 	static XSSFSheet sh;
-	public static String getStringData(int a, int b, String sheet) throws IOException{
-		f=new FileInputStream("C:\\Users\\Dell\\eclipse-workspace\\GroceryShopping\\src\\test\\resources\\testdata.xlsx");
-		wb=new XSSFWorkbook(f);
-		sh=wb.getSheet(sheet);
-		XSSFRow r=sh.getRow(a);
-		XSSFCell c=r.getCell(b);
+
+	public static String getStringData(int a, int b, String sheet) throws IOException {
+		f = new FileInputStream(
+				"C:\\Users\\Dell\\eclipse-workspace\\GroceryShopping\\src\\test\\resources\\testdata.xlsx");
+		wb = new XSSFWorkbook(f);
+		sh = wb.getSheet(sheet);
+		XSSFRow r = sh.getRow(a);
+		XSSFCell c = r.getCell(b);
 		return c.getStringCellValue();
 	}
-	public static String getIntegerData(int a, int b, String sheet) throws IOException{
-		f=new FileInputStream("C:\\Users\\Dell\\eclipse-workspace\\GroceryShopping\\src\\test\\resources\\testdata.xlsx");
-		wb=new XSSFWorkbook(f);
-		sh=wb.getSheet(sheet);
-		XSSFRow r=sh.getRow(a);
-		XSSFCell c=r.getCell(b);
+
+	public static String getIntegerData(int a, int b, String sheet) throws IOException {
+		f = new FileInputStream(
+				"C:\\Users\\Dell\\eclipse-workspace\\GroceryShopping\\src\\test\\resources\\testdata.xlsx");
+		wb = new XSSFWorkbook(f);
+		sh = wb.getSheet(sheet);
+		XSSFRow r = sh.getRow(a);
+		XSSFCell c = r.getCell(b);
 		return c.getStringCellValue();
 	}
 

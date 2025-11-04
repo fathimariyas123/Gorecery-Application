@@ -14,13 +14,12 @@ import shoppingAutomaticaly.TestNGBase;
 import utilities.Excelutility;
 
 public class HomeTest extends TestNGBase {
-	
+
 	@Test
-	public void verifyUserisabletoSuccessfulLogout() throws IOException 
-	{
+	public void verifyUserisabletoSuccessfulLogout() throws IOException {
 		String usernamevalue = Excelutility.getStringData(0, 0, "Loginpage");
 		String passwordvalue = Excelutility.getStringData(0, 1, "Loginpage");
-		
+
 		Loginpage loginpage = new Loginpage(driver);
 		loginpage.verifyValidUsernameonUsernamefield(usernamevalue);
 		loginpage.verifyValidPasswordonPasswordfield(passwordvalue);
@@ -28,8 +27,8 @@ public class HomeTest extends TestNGBase {
 		HomePage homepage = new HomePage(driver);
 		homepage.verifyUserisabletoClicktheAdminIcon();
 		homepage.verifyUserisabletoClicktheLogoutIcon();
-		String expected="7rmart supermarket";
-		String actual=homepage.isTitleDisplayed();
-		Assert.assertEquals(actual,expected ,"user is able to login");
+		String expected = "7rmart supermarket";
+		String actual = homepage.isTitleDisplayed();
+		Assert.assertEquals(actual, expected, "user is able to login");
 	}
 }
